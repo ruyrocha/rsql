@@ -12,6 +12,8 @@ Parquet and CSV.
 The wire protocol, roles, NOTIFY, replication and Parquet scans into a single
 binary.
 
+Think of replicated SQLite, own Parquet engine, and live queries.
+
 ## License
 
 MIT License. See [LICENSE](LICENSE).
